@@ -85,7 +85,7 @@ h2.disp:first-of-type{margin-top:34px}
   letter-spacing:.02em; color:var(--ink-3)}
 /* Previews have no loser: both teams read at full strength, and the teal
    score alone marks who is favoured. */
-#wk3 .muhead .l,#wk11 .muhead .l{color:var(--ink)}
+#wk3 .muhead .l,#wk12 .muhead .l{color:var(--ink)}
 .score{font-size:16px; font-weight:700; text-align:center; font-variant-numeric:tabular-nums}
 .score.hi{color:var(--good)} .score.lo{color:var(--ink-3)}
 .vs{font-size:9.5px; letter-spacing:.1em; color:var(--ink-3); text-align:center; text-transform:uppercase}
@@ -163,7 +163,7 @@ footer a{color:var(--good)}
   <div class="masthead">
     <p class="eyebrow">Laker Legends &nbsp;&middot;&nbsp; Week-by-week &nbsp;&middot;&nbsp; <a href="https://scotterall-cs.github.io/laker-legends/">The Record Book &rarr;</a></p>
     <h1 class="disp">2026 Season</h1>
-    <p class="standfirst">Every week of the season, recapped from the box score and measured against the best lineup each roster could have started. Ten weeks played, four to go before the playoffs.</p>
+    <p class="standfirst">Every week of the season, recapped from the box score and measured against the best lineup each roster could have started. Eleven weeks played, three to go, three teams in.</p>
   </div>
 
   <div class="picker">
@@ -178,10 +178,11 @@ footer a{color:var(--good)}
       <option value="wk7">Week 7 &mdash; recap</option>
       <option value="wk8">Week 8 &mdash; recap</option>
       <option value="wk9">Week 9 &mdash; recap</option>
-      <option value="wk10" selected>Week 10 &mdash; full recap</option>
-      <option value="wk11">Week 11 &mdash; preview</option>
+      <option value="wk10">Week 10 &mdash; recap</option>
+      <option value="wk11" selected>Week 11 &mdash; full recap</option>
+      <option value="wk12">Week 12 &mdash; preview</option>
     </select>
-    <span class="status" id="status">Week 10 &middot; corrections close Thu 19 Nov</span>
+    <span class="status" id="status">Week 11 &middot; corrections close Thu 26 Nov</span>
   </div>
 
   <!-- ══════════════ WEEK 1 ══════════════ -->
@@ -1418,7 +1419,7 @@ footer a{color:var(--good)}
   </section>
 
   <!-- ══════════════ WEEK 10 ══════════════ -->
-  <section id="wk10">
+  <section id="wk10" hidden>
     <h2 class="disp">Week 10</h2>
     <p class="sub-h">The second-highest-scoring week of the season, a clinched playoff spot, a perfect lineup with an empty bench, and the first week all year in which not one defeated team could have won it from the bench.</p>
 
@@ -1541,7 +1542,7 @@ footer a{color:var(--good)}
       </ul></div>
     </div>
 
-    <p class="sub-h2">Season to date, lineup efficiency</p>
+    <p class="sub-h2">Lineup efficiency through ten weeks</p>
     <div class="tablewrap"><table>
       <thead><tr><th scope="col">Team</th><th scope="col">Scored</th><th scope="col">Possible</th><th scope="col">Season</th><th scope="col">W6</th><th scope="col">W7</th><th scope="col">W8</th><th scope="col">W9</th><th scope="col">W10</th><th scope="col">Benched</th></tr></thead>
       <tbody>
@@ -1569,61 +1570,212 @@ footer a{color:var(--good)}
   </section>
 
   <!-- ══════════════ WEEK 11 ══════════════ -->
-  <section id="wk11" hidden>
-    <h2 class="disp">Week 11 preview</h2>
-    <p class="sub-h">Projections are Yahoo&rsquo;s as of Tuesday 17 November and will move as the week develops. Six teams are separated by one game in the middle of the table, and one game on this board projects lower than any in the season so far.</p>
+  <section id="wk11">
+    <h2 class="disp">Week 11</h2>
+    <p class="sub-h">Three perfect lineups, all three winners. Three teams clinched. And after eleven weeks and 1,384 points each, <b>0.32 points</b> separate the top two.</p>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">Mike Honcho</span><span class="score hi">133.06</span><span class="vs">def</span><span class="score lo">104.10</span><span class="l">St. Dorothy Mantooth</span></div>
+      <p class="muline">Margin 28.96 &middot; highest score of the week &middot; a perfect lineup &middot; and a 0.76 near miss</p>
+      <div class="mubody">
+        <p><b>Cody played a perfect lineup</b> &mdash; 133.06 from a roster whose ceiling was exactly 133.06 &mdash; clinched, and took the number one seed by <b>0.32 points</b>. Chuba Hubbard 27.00, Derrick Henry 17.10, Tetairoa McMillan 16.10. He leads the league in efficiency at 94.7%, in points scored, and concedes 68.38 fewer than anyone else. He also paid <b>$15 for Dallas Goedert</b> on 18 November and started him for 4.30 &mdash; the tight end Sam bought for $8 in October and cut six days later.</p>
+        <p><b>Sam left 61.76 on the bench, the most anyone has wasted in a single week all season.</b> Mike Evans 19.90, Ladd McConkey 18.20, Bryce Young 16.96. 78.7%, his second-worst week of the year. And the twist: <b>his optimal lineup, 132.30, still loses this game by 0.76.</b> There was no version of the week in which he won it.</p>
+      </div>
+      <div class="keys"><span class="pill top">Hubbard 27.00</span><span class="pill top">Perfect lineup</span><span class="pill top">#1 seed by 0.32</span><span class="pill flop">Evans 19.90 benched</span><span class="pill flop">61.76 wasted, optimal still loses by 0.76</span></div>
+    </div>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">August West</span><span class="score hi">129.66</span><span class="vs">def</span><span class="score lo">122.50</span><span class="l">No Suh For You</span></div>
+      <p class="muline">Margin 7.16 &middot; closest of the week &middot; winnable from the bench</p>
+      <div class="mubody">
+        <p>Cook won his second in a row on Jahmyr Gibbs 25.80 and Ashton Jeanty 25.40, and did it at 96.9% while leaving Caleb Williams 15.34 and David Montgomery 14.90 unplayed. He picked up <b>Michael Mayer the morning of the game and started him for 0.90</b>, Kyle Pitts being on bye, which is the first week since September that Cook has not had a Pitts decision to get wrong.</p>
+        <p><b>Calvin lost his third in a row with Bucky Irving&rsquo;s 17.50 on the bench</b> behind Jonathan Taylor&rsquo;s 4.70. His optimal lineup, 143.10, wins the game by thirteen. 122.50 was the fourth-highest total of the week; 85.6% was his worst managed week since week 4. He is 5&ndash;6 with the fifth-most points in the league and is now outside the places.</p>
+      </div>
+      <div class="keys"><span class="pill top">Gibbs 25.80</span><span class="pill top">Jeanty 25.40</span><span class="pill top">Kelce 22.40</span><span class="pill flop">Irving 17.50 benched, lost by 7.16</span><span class="pill flop">Taylor 4.70</span></div>
+    </div>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">The Fosterbas</span><span class="score hi">119.50</span><span class="vs">def</span><span class="score lo">69.16</span><span class="l">Antonio Banderas</span></div>
+      <p class="muline">Margin 50.34 &middot; biggest of the week &middot; Foster clinches</p>
+      <div class="mubody">
+        <p><b>Dak Prescott scored 36.90, the best individual total of the week</b>, and Foster recorded <b>his best managed week of the season at 98.4%</b>. Javonte Williams added 22.60. Jordan Love was on bye, so for one week the longest-running saga in the league had nothing to say. He is 8&ndash;3 and has clinched.</p>
+        <p><b>Kozel released Lamar Jackson on 19 November</b>, five weeks after the last of five consecutive starts from the IR slot for 0.00. He then scored <b>69.16, the lowest total of the week</b>, with Kyren Williams, Bijan Robinson, Josh Jacobs and the Rams all on bye. 93.8% of a very small ceiling. Brock Bowers started for 0.00.</p>
+      </div>
+      <div class="keys"><span class="pill top">Dak 36.90</span><span class="pill top">Javonte 22.60</span><span class="pill top">Mahomes 25.96</span><span class="pill flop">Bowers 0.00</span><span class="pill flop">Metcalf 0.70</span></div>
+    </div>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">Fortier&rsquo;s Mandingos</span><span class="score hi">114.96</span><span class="vs">def</span><span class="score lo">77.40</span><span class="l">Connor&rsquo;s team</span></div>
+      <p class="muline">Margin 37.56 &middot; a second perfect lineup &middot; and the $46 man delivers</p>
+      <div class="mubody">
+        <p><b>Zac played his second perfect lineup of the season</b> and 2.00 was all his bench produced. <b>Jonah Coleman, the $46 claim from the waiver run that emptied his budget, scored 33.90</b> and was named the fantasy player of the week. Omar Cooper Jr., the $47 half of the same run, scored 0.00 from the bench. Zac is 6&ndash;5, has benched fewer points than anyone in the league, and has not had a dollar to spend since October.</p>
+        <p><b>Connor benched Tyler Shough for 15.28 and started Bo Nix.</b> That is the third time this season the same two names have gone against him: he benched Nix for 26.18 in week 7, benched Shough for 19.70 in week 9, and has now done it again. 46.28 unplayed, 85.3%, and a 37.56 defeat.</p>
+      </div>
+      <div class="keys"><span class="pill top">$46 Coleman 33.90</span><span class="pill top">Perfect lineup</span><span class="pill top">$0 Boswell 13.00</span><span class="pill flop">Shough 15.28 benched, 3rd time</span><span class="pill flop">$47 Cooper 0.00</span></div>
+    </div>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">Least LIKELY to Succeed</span><span class="score hi">110.16</span><span class="vs">def</span><span class="score lo">94.44</span><span class="l">Eastern Hognosers</span></div>
+      <p class="muline">Margin 15.72 &middot; Alex loses for the first time since week 1</p>
+      <div class="mubody">
+        <p>Austin took the win the preview said he needed, beating a team above him for the first time in weeks. CeeDee Lamb 24.70 and the Bears defence 21.00 did it, and he left 40.10 on the bench doing it, Jameson Williams 17.30 among it. 6&ndash;5, third-most points in the league, and the last playoff place is genuinely his to take.</p>
+        <p><b>Alex lost for the first time since week 1</b> and scored <b>94.44, his lowest total of the season</b>, at 96.8% &mdash; his best managed week since week 6. Jaxon Smith-Njigba and KC Concepcion were on bye and Kenneth Walker scored 0.00 on the bench. He has clinched; he has also handed Cody the top seed by a third of a point.</p>
+      </div>
+      <div class="keys"><span class="pill top">Lamb 24.70</span><span class="pill top">Bears DEF 21.00</span><span class="pill flop">J. Williams 17.30 benched</span><span class="pill flop">Alex 94.44, season low</span></div>
+    </div>
+
+    <div class="mu">
+      <div class="muhead"><span class="w">Saucy Move evan</span><span class="score hi">92.04</span><span class="vs">def</span><span class="score lo">85.22</span><span class="l">the11s</span></div>
+      <p class="muline">Margin 6.82 &middot; winnable from the bench &middot; the projection said 109.69 combined</p>
+      <div class="mubody">
+        <p>The preview called this the thinnest game of the season, projected at 109.69 between them. They produced 177.26. <b>Evan played a perfect lineup with an empty bench</b> &mdash; every reserve he owned was on bye &mdash; three days after rebuilding the roster in an afternoon: <b>Justin Herbert, Emari Demercado and Chig Okonkwo, all added 19 November, all started, 34.94 between them.</b> Herbert is his fourth starting quarterback of the season after Hurts, Murray and Stafford.</p>
+        <p><b>Brooks had the win on his bench again</b>, losing by 6.82 with Braelon Allen 8.90 and Jalen Coker 6.70 unplayed while Luther Burden started for 2.30. The optimal lineup wins by 3.78. <b>Drake Maye is now on injured reserve</b>, so he picked up Cam Ward, his fourth quarterback, who returned 22.22. Fifth straight defeat, 2&ndash;9, 25 moves and 468.98 benched for the season.</p>
+      </div>
+      <div class="keys"><span class="pill top">Perfect lineup, empty bench</span><span class="pill top">Herbert 22.44</span><span class="pill top">Cam Ward 22.22</span><span class="pill flop">Braelon 8.90 benched, lost by 6.82</span><span class="pill flop">Burden 2.30</span></div>
+    </div>
+
+    <p class="sub-h2">Standings after eleven weeks</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">Manager</th><th scope="col">W&ndash;L</th><th scope="col">PF</th><th scope="col">PA</th><th scope="col">Streak</th><th scope="col">FAB</th><th scope="col">Moves</th></tr></thead>
+      <tbody>
+        <tr><td class="dim">1</td><td class="name">Mike Honcho &#9733;</td><td class="dim">Cody</td><td><b>9&ndash;2</b></td><td class="good">1384.16</td><td class="good">1061.56</td><td class="good">W2</td><td class="dim">$85</td><td class="good">7</td></tr>
+        <tr><td class="dim">2</td><td class="name">Eastern Hognosers &#9733;</td><td class="dim">Alex</td><td><b>9&ndash;2</b></td><td class="good">1383.84</td><td class="dim">1184.28</td><td class="dim">L1</td><td class="dim">$84</td><td class="dim">15</td></tr>
+        <tr><td class="dim">3</td><td class="name">The Fosterbas &#9733;</td><td class="dim">Foster</td><td><b>8&ndash;3</b></td><td class="num">1292.54</td><td class="dim">1152.70</td><td class="good">W1</td><td class="dim">$64</td><td class="dim">11</td></tr>
+        <tr><td class="dim">4</td><td class="name">Least LIKELY to Succeed</td><td class="dim">Austin</td><td><b>6&ndash;5</b></td><td class="num">1295.96</td><td class="dim">1231.88</td><td class="dim">W1</td><td class="bad">$15</td><td class="bad">20</td></tr>
+        <tr><td class="dim">5</td><td class="name">August West</td><td class="dim">Cook</td><td><b>6&ndash;5</b></td><td class="num">1187.48</td><td class="dim">1223.52</td><td class="good">W2</td><td class="dim">$87</td><td class="dim">12</td></tr>
+        <tr><td class="dim">6</td><td class="name">Fortier&rsquo;s Mandingos</td><td class="dim">Zac</td><td><b>6&ndash;5</b></td><td class="num">1103.66</td><td class="dim">1129.94</td><td class="dim">W1</td><td class="bad">$0</td><td class="dim">14</td></tr>
+        <tr><td class="dim">7</td><td class="name">No Suh For You</td><td class="dim">Calvin</td><td><b>5&ndash;6</b></td><td class="num">1264.02</td><td class="bad">1252.42</td><td class="bad">L3</td><td class="dim">$100</td><td class="good">7</td></tr>
+        <tr><td class="dim">8</td><td class="name">Antonio Banderas</td><td class="dim">Kozel</td><td><b>4&ndash;7</b></td><td class="num">1135.42</td><td class="dim">1231.34</td><td class="dim">L1</td><td class="dim">$100</td><td class="dim">10</td></tr>
+        <tr><td class="dim">9</td><td class="name">Connor&rsquo;s team</td><td class="dim">Connor</td><td><b>4&ndash;7</b></td><td class="num">1089.22</td><td class="dim">1233.56</td><td class="dim">L1</td><td class="dim">$62</td><td class="dim">12</td></tr>
+        <tr><td class="dim">10</td><td class="name">Saucy Move evan</td><td class="dim">Evan</td><td><b>4&ndash;7</b></td><td class="num">1012.92</td><td class="dim">1142.20</td><td class="dim">W1</td><td class="dim">$95</td><td class="dim">9</td></tr>
+        <tr><td class="dim">11</td><td class="name">St. Dorothy Mantooth</td><td class="dim">Sam</td><td><b>3&ndash;8</b></td><td class="num">1174.22</td><td class="bad">1260.76</td><td class="dim">L1</td><td class="dim">$40</td><td class="dim">14</td></tr>
+        <tr><td class="dim">12</td><td class="name">the11s</td><td class="dim">Brooks</td><td><b>2&ndash;9</b></td><td class="bad">969.88</td><td class="dim">1189.16</td><td class="bad">L5</td><td class="bad">$5</td><td class="bad">25</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muline" style="margin-top:8px">&#9733; clinched a playoff spot &middot; Mike Honcho leads on points for by 0.32</p>
+
+    <p class="sub-h2">Week 11 extremes</p>
+    <div class="cols">
+      <div><p class="sub-h2" style="margin-top:0">Best starters</p><ul class="ex">
+        <li><span class="v good">36.90</span><span class="w">Dak Prescott <span class="mono">QB</span></span><span class="when">The Fosterbas</span></li>
+        <li><span class="v good">33.90</span><span class="w">Jonah Coleman <span class="mono">RB</span></span><span class="when">Fortier&rsquo;s &middot; the $46 claim</span></li>
+        <li><span class="v good">27.00</span><span class="w">Chuba Hubbard <span class="mono">RB</span></span><span class="when">Mike Honcho</span></li>
+        <li><span class="v good">25.96</span><span class="w">Patrick Mahomes <span class="mono">QB</span></span><span class="when">Antonio Banderas &middot; in a loss</span></li>
+        <li><span class="v good">25.80</span><span class="w">Jahmyr Gibbs <span class="mono">RB</span></span><span class="when">August West</span></li>
+        <li><span class="v good">25.40</span><span class="w">Ashton Jeanty <span class="mono">RB</span></span><span class="when">August West</span></li>
+      </ul></div>
+      <div><p class="sub-h2" style="margin-top:0">Worst starters</p><ul class="ex">
+        <li><span class="v bad">0.00</span><span class="w">Brock Bowers <span class="mono">TE</span></span><span class="when">Antonio Banderas</span></li>
+        <li><span class="v bad">0.70</span><span class="w">DK Metcalf <span class="mono">WR</span></span><span class="when">Antonio Banderas</span></li>
+        <li><span class="v bad">0.90</span><span class="w">Michael Mayer <span class="mono">TE</span></span><span class="when">August West &middot; added that morning</span></li>
+        <li><span class="v bad">1.50</span><span class="w">Jordyn Tyson <span class="mono">WR</span></span><span class="when">Eastern Hognosers</span></li>
+        <li><span class="v bad">1.60</span><span class="w">Ryan Flournoy <span class="mono">WR</span></span><span class="when">Saucy Move evan &middot; won anyway</span></li>
+        <li><span class="v bad">2.00</span><span class="w">Buccaneers <span class="mono">DEF</span></span><span class="when">Antonio Banderas</span></li>
+      </ul></div>
+    </div>
+
+    <div class="cols" style="margin-top:24px">
+      <div><p class="sub-h2" style="margin-top:0">Biggest benched</p><ul class="ex">
+        <li><span class="v bad">19.90</span><span class="w">Mike Evans</span><span class="when">St. Dorothy Mantooth</span></li>
+        <li><span class="v bad">18.20</span><span class="w">Ladd McConkey</span><span class="when">St. Dorothy Mantooth</span></li>
+        <li><span class="v bad">17.50</span><span class="w">Bucky Irving</span><span class="when">No Suh For You &middot; lost by 7.16</span></li>
+        <li><span class="v bad">17.30</span><span class="w">Jameson Williams</span><span class="when">Least LIKELY to Succeed</span></li>
+        <li><span class="v bad">16.96</span><span class="w">Bryce Young</span><span class="when">St. Dorothy Mantooth</span></li>
+        <li><span class="v bad">15.34</span><span class="w">Caleb Williams</span><span class="when">August West</span></li>
+      </ul></div>
+      <div><p class="sub-h2" style="margin-top:0">Lineup efficiency, week 11</p><ul class="ex">
+        <li><span class="v good">100.0%</span><span class="w">Mike Honcho</span><span class="when">and took the top seed</span></li>
+        <li><span class="v good">100.0%</span><span class="w">Fortier&rsquo;s Mandingos</span><span class="when">his second of the season</span></li>
+        <li><span class="v good">100.0%</span><span class="w">Saucy Move evan</span><span class="when">0.00 benched</span></li>
+        <li><span class="v good">98.4%</span><span class="w">The Fosterbas</span><span class="when">his best week of the year</span></li>
+        <li><span class="v bad">85.3%</span><span class="w">Connor&rsquo;s team</span><span class="when">46.28 benched</span></li>
+        <li><span class="v bad">78.7%</span><span class="w">St. Dorothy Mantooth</span><span class="when">61.76 wasted, worst of the season</span></li>
+      </ul></div>
+    </div>
+
+    <p class="sub-h2">Season to date, lineup efficiency</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th scope="col">Team</th><th scope="col">Scored</th><th scope="col">Possible</th><th scope="col">Season</th><th scope="col">W7</th><th scope="col">W8</th><th scope="col">W9</th><th scope="col">W10</th><th scope="col">W11</th><th scope="col">Benched</th></tr></thead>
+      <tbody>
+        <tr><td class="name">Mike Honcho</td><td class="num">1384.16</td><td class="dim">1462.18</td><td class="good">94.7%</td><td class="dim">93.2</td><td class="good">100.0</td><td class="dim">90.7</td><td class="good">99.5</td><td class="good">100.0</td><td class="dim">337.34</td></tr>
+        <tr><td class="name">Eastern Hognosers</td><td class="num">1383.84</td><td class="dim">1483.84</td><td class="good">93.3%</td><td class="dim">90.1</td><td class="dim">89.3</td><td class="dim">88.0</td><td class="bad">87.7</td><td class="dim">96.8</td><td class="good">294.60</td></tr>
+        <tr><td class="name">The Fosterbas</td><td class="num">1292.54</td><td class="dim">1387.64</td><td class="good">93.1%</td><td class="dim">96.5</td><td class="dim">90.6</td><td class="bad">85.6</td><td class="dim">97.3</td><td class="good">98.4</td><td class="bad">411.64</td></tr>
+        <tr><td class="name">Fortier&rsquo;s Mandingos</td><td class="num">1103.66</td><td class="dim">1192.50</td><td class="good">92.6%</td><td class="good">100.0</td><td class="dim">96.9</td><td class="dim">94.8</td><td class="dim">95.8</td><td class="good">100.0</td><td class="good">195.48</td></tr>
+        <tr><td class="name">No Suh For You</td><td class="num">1264.02</td><td class="dim">1365.82</td><td class="good">92.5%</td><td class="good">100.0</td><td class="good">100.0</td><td class="dim">96.9</td><td class="dim">96.1</td><td class="bad">85.6</td><td class="dim">364.80</td></tr>
+        <tr><td class="name">August West</td><td class="num">1187.48</td><td class="dim">1295.96</td><td class="num">91.6%</td><td class="dim">97.1</td><td class="good">100.0</td><td class="dim">95.3</td><td class="good">100.0</td><td class="dim">96.9</td><td class="dim">277.34</td></tr>
+        <tr><td class="name">Antonio Banderas</td><td class="num">1135.42</td><td class="dim">1244.72</td><td class="num">91.2%</td><td class="dim">91.2</td><td class="dim">85.0</td><td class="bad">80.2</td><td class="dim">93.2</td><td class="dim">93.8</td><td class="dim">324.32</td></tr>
+        <tr><td class="name">Least LIKELY to Succeed</td><td class="num">1295.96</td><td class="dim">1463.96</td><td class="num">88.5%</td><td class="dim">86.2</td><td class="dim">91.1</td><td class="dim">89.6</td><td class="bad">85.2</td><td class="dim">87.0</td><td class="bad">425.90</td></tr>
+        <tr><td class="name">St. Dorothy Mantooth</td><td class="num">1174.22</td><td class="dim">1335.94</td><td class="num">87.9%</td><td class="dim">88.0</td><td class="dim">88.8</td><td class="good">100.0</td><td class="dim">89.2</td><td class="bad">78.7</td><td class="bad">429.26</td></tr>
+        <tr><td class="name">Saucy Move evan</td><td class="num">1012.92</td><td class="dim">1155.98</td><td class="num">87.6%</td><td class="dim">95.1</td><td class="dim">93.6</td><td class="bad">72.0</td><td class="dim">88.6</td><td class="good">100.0</td><td class="dim">285.08</td></tr>
+        <tr><td class="name">Connor&rsquo;s team</td><td class="num">1089.22</td><td class="dim">1260.26</td><td class="bad">86.4%</td><td class="dim">90.3</td><td class="good">100.0</td><td class="dim">87.9</td><td class="dim">97.7</td><td class="bad">85.3</td><td class="bad">444.18</td></tr>
+        <tr><td class="name">the11s</td><td class="num">969.88</td><td class="dim">1192.44</td><td class="bad">81.3%</td><td class="dim">83.4</td><td class="bad">79.1</td><td class="dim">92.6</td><td class="bad">82.3</td><td class="dim">88.9</td><td class="bad">468.98</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="notes" style="margin-top:18px">
+      <p><strong>Two paid claims, and one of them is a repeat offender.</strong> Cody paid <b>$15 for Dallas Goedert</b> on 18 November and started him for 4.30. Sam had paid $8 for the same tight end on 28 October, started him once for 5.20, and cut him six days later. Sam&rsquo;s other move: <b>$6 for the Bills defence</b>, which returned 10.50.</p>
+      <p><strong>Kozel released Lamar Jackson on 19 November.</strong> Five consecutive weeks of starting him from the IR slot for 0.00, and a week after finally starting Mahomes instead for 36.42.</p>
+      <p><strong>Evan rebuilt his roster in one afternoon and played a perfect lineup.</strong> Justin Herbert, Emari Demercado and Chig Okonkwo, all added 19 November, all started, 34.94 between them. Herbert is the fourth quarterback he has started this season.</p>
+      <p><strong>Still no trades all season</strong>, by anyone, in either direction, through eleven weeks.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ WEEK 12 ══════════════ -->
+  <section id="wk12" hidden>
+    <h2 class="disp">Week 12 preview</h2>
+    <p class="sub-h">Projections are Yahoo&rsquo;s as of Tuesday 24 November. Three teams are in. Three are tied at 6&ndash;5 for the remaining places, with a fourth one game back holding the fifth-most points in the league.</p>
 
     <div class="tablewrap"><table>
       <thead><tr><th scope="col">Team</th><th scope="col">Rec</th><th scope="col">Proj</th><th scope="col">Team</th><th scope="col">Rec</th><th scope="col">Proj</th><th scope="col">Edge</th></tr></thead>
       <tbody>
-        <tr><td class="name">Fortier&rsquo;s Mandingos</td><td class="dim">5&ndash;5</td><td class="num">103.05</td><td class="name">Connor&rsquo;s team</td><td class="dim">4&ndash;6</td><td class="num">107.11</td><td class="good">Connor 4.06</td></tr>
-        <tr><td class="name">the11s</td><td class="dim">2&ndash;8</td><td class="bad">59.02</td><td class="name">Saucy Move evan</td><td class="dim">3&ndash;7</td><td class="bad">50.67</td><td class="good">the11s 8.35</td></tr>
-        <tr><td class="name">August West</td><td class="dim">5&ndash;5</td><td class="num">102.67</td><td class="name">No Suh For You</td><td class="dim">5&ndash;5</td><td class="num">93.69</td><td class="good">August West 8.98</td></tr>
-        <tr><td class="name">Least LIKELY to Succeed</td><td class="dim">5&ndash;5</td><td class="num">100.21</td><td class="name">Eastern Hognosers</td><td class="dim">9&ndash;1</td><td class="num">111.99</td><td class="good">Hognosers 11.78</td></tr>
-        <tr><td class="name">St. Dorothy Mantooth</td><td class="dim">3&ndash;7</td><td class="bad">72.51</td><td class="name">Mike Honcho</td><td class="dim">8&ndash;2</td><td class="num">93.23</td><td class="good">Honcho 20.72</td></tr>
-        <tr><td class="name">The Fosterbas</td><td class="dim">7&ndash;3</td><td class="num">97.68</td><td class="name">Antonio Banderas</td><td class="dim">4&ndash;6</td><td class="bad">61.99</td><td class="good">Fosterbas 35.69</td></tr>
+        <tr><td class="name">The Fosterbas</td><td class="dim">8&ndash;3</td><td class="num">107.48</td><td class="name">the11s</td><td class="dim">2&ndash;9</td><td class="num">100.47</td><td class="good">Fosterbas 7.01</td></tr>
+        <tr><td class="name">Connor&rsquo;s team</td><td class="dim">4&ndash;7</td><td class="num">104.27</td><td class="name">Mike Honcho</td><td class="dim">9&ndash;2</td><td class="num">115.37</td><td class="good">Honcho 11.10</td></tr>
+        <tr><td class="name">August West</td><td class="dim">6&ndash;5</td><td class="num">107.81</td><td class="name">Eastern Hognosers</td><td class="dim">9&ndash;2</td><td class="num">125.39</td><td class="good">Hognosers 17.58</td></tr>
+        <tr><td class="name">St. Dorothy Mantooth</td><td class="dim">3&ndash;8</td><td class="bad">97.38</td><td class="name">Least LIKELY to Succeed</td><td class="dim">6&ndash;5</td><td class="num">115.30</td><td class="good">Least LIKELY 17.92</td></tr>
+        <tr><td class="name">Fortier&rsquo;s Mandingos</td><td class="dim">6&ndash;5</td><td class="num">106.05</td><td class="name">Antonio Banderas</td><td class="dim">4&ndash;7</td><td class="bad">83.50</td><td class="good">Fortier&rsquo;s 22.55</td></tr>
+        <tr><td class="name">No Suh For You</td><td class="dim">5&ndash;6</td><td class="num">108.41</td><td class="name">Saucy Move evan</td><td class="dim">4&ndash;7</td><td class="bad">85.26</td><td class="good">No Suh 23.15</td></tr>
       </tbody>
     </table></div>
 
     <div class="mu" style="margin-top:26px">
-      <div class="muhead"><span class="w">the11s</span><span class="score hi">59.02</span><span class="vs">vs</span><span class="score lo">50.67</span><span class="l">Saucy Move evan</span></div>
-      <p class="muline">Projected 109.69 combined &middot; the thinnest game of the season by thirty-nine points</p>
-      <div class="mubody"><p>Two rosters have been reduced to almost nothing by byes and injuries at the same time. The <b>combined projection of 109.69 is lower than eight individual scores posted in week 10 alone</b>, and barely half the 211.90 one man scored in a single week in 2021. Brooks is 2&ndash;8 and has benched 451 points; Evan has left an unmanned slot in each of the last two weeks. <b>Whoever manages to field nine players who are playing probably wins.</b></p></div>
+      <div class="muhead"><span class="w">August West</span><span class="score lo">107.81</span><span class="vs">vs</span><span class="score hi">125.39</span><span class="l">Eastern Hognosers</span></div>
+      <p class="muline">The biggest game of the week for the table &middot; Cook needs it, Alex does not</p>
+      <div class="mubody"><p>Cook is 6&ndash;5 and in a three-way tie for the last places; Alex has clinched and is playing for a seed he has just handed away by 0.32. <b>Cook has run at 95% or better in five of his last six weeks</b>, including two perfect lineups, and is the best-managed team outside the top three. The projection says he loses by 17.58. The form says otherwise.</p></div>
     </div>
 
     <div class="mu">
-      <div class="muhead"><span class="w">Fortier&rsquo;s Mandingos</span><span class="score lo">103.05</span><span class="vs">vs</span><span class="score hi">107.11</span><span class="l">Connor&rsquo;s team</span></div>
-      <p class="muline">4.06 apart &middot; the closest line on the board &middot; a playoff eliminator</p>
-      <div class="mubody"><p>Zac is 5&ndash;5 with no budget left; Connor is 4&ndash;6 and has won two of three at 100.0% and 97.7%. The loser is realistically out of the running. Connor has been the most improved manager in the league since week 6 and is a narrow favourite against a team that just scored 83.80 with nothing on its bench.</p></div>
+      <div class="muhead"><span class="w">No Suh For You</span><span class="score hi">108.41</span><span class="vs">vs</span><span class="score lo">85.26</span><span class="l">Saucy Move evan</span></div>
+      <p class="muline">Calvin&rsquo;s season is on this one</p>
+      <div class="mubody"><p>Three straight defeats have put Calvin at 5&ndash;6 and outside the places despite the <b>fifth-most points in the league</b>. He has made seven roster moves all season and has three perfect lineups. Evan has won two of three, has played a perfect lineup of his own, and is on his fourth quarterback. <b>Calvin almost certainly needs all three remaining games.</b></p></div>
     </div>
 
     <div class="mu">
-      <div class="muhead"><span class="w">August West</span><span class="score hi">102.67</span><span class="vs">vs</span><span class="score lo">93.69</span><span class="l">No Suh For You</span></div>
-      <p class="muline">Both 5&ndash;5 &middot; a straight fight for a playoff place</p>
-      <div class="mubody"><p>Cook comes in off a perfect lineup with an empty bench and a healthy kicker for the first time in a month. Calvin has lost two straight, has made six roster moves all season, and has the second-best efficiency in the league. <b>Two of the four best-managed teams in the league, both 5&ndash;5, both needing it.</b></p></div>
+      <div class="muhead"><span class="w">Fortier&rsquo;s Mandingos</span><span class="score hi">106.05</span><span class="vs">vs</span><span class="score lo">83.50</span><span class="l">Antonio Banderas</span></div>
+      <p class="muline">Projected edge 22.55 &middot; Zac can bank a place</p>
+      <div class="mubody"><p>Zac is 6&ndash;5 off the back of a perfect lineup and a 33.90 from the $46 running back who looked like a waste of money three weeks ago. Kozel is 4&ndash;7, projects second-lowest on the board, and has just come through the worst bye week anyone has had. <b>Zac has no waiver budget, the fewest benched points in the league, and the easiest-looking game of the three contenders.</b></p></div>
     </div>
 
     <div class="mu">
-      <div class="muhead"><span class="w">St. Dorothy Mantooth</span><span class="score lo">72.51</span><span class="vs">vs</span><span class="score hi">93.23</span><span class="l">Mike Honcho</span></div>
-      <p class="muline">Projected edge 20.72 &middot; Sam is projected lowest but one</p>
-      <div class="mubody"><p>Sam has just posted 147.36 and is projected for <b>72.51</b>, the second-lowest figure on the board, which is what a bye week does. Cody is 8&ndash;2, leads the league in lineup efficiency and concedes the fewest points. The 3&ndash;7 record is a fair reflection of a season in which Sam has conceded the most points in the league and played one perfect lineup in a defeat.</p></div>
+      <div class="muhead"><span class="w">St. Dorothy Mantooth</span><span class="score lo">97.38</span><span class="vs">vs</span><span class="score hi">115.30</span><span class="l">Least LIKELY to Succeed</span></div>
+      <p class="muline">Projected edge 17.92 &middot; the spoiler role</p>
+      <div class="mubody"><p>Sam is 3&ndash;8 and out of it, and has conceded more points than anyone in the league. Austin is 6&ndash;5 with the third-most points scored and the second-most benched. <b>The only thing left for Sam this season is deciding somebody else&rsquo;s.</b> On the evidence of week 11, when he wasted 61.76 and would have lost anyway, he will probably manage to do neither.</p></div>
     </div>
 
     <div class="mu">
-      <div class="muhead"><span class="w">Least LIKELY to Succeed</span><span class="score lo">100.21</span><span class="vs">vs</span><span class="score hi">111.99</span><span class="l">Eastern Hognosers</span></div>
-      <p class="muline">Projected edge 11.78 &middot; the clinched team against the unluckiest</p>
-      <div class="mubody"><p>Alex has already clinched and his lineup management has slipped five weeks running. Austin is 5&ndash;5 with the third-most points in the league and 385.80 benched. <b>If Austin is going to make the playoffs on points he has to start beating the teams above him</b>, and this is the first of two chances.</p></div>
+      <div class="muhead"><span class="w">Connor&rsquo;s team</span><span class="score lo">104.27</span><span class="vs">vs</span><span class="score hi">115.37</span><span class="l">Mike Honcho</span></div>
+      <p class="muline">Projected edge 11.10 &middot; the top seed against the most improved</p>
+      <div class="mubody"><p>Cody leads the league in everything that can be counted and has 0.32 points of cushion. Connor is 4&ndash;7 and eliminated in all but arithmetic, but has posted 100.0% and 97.7% weeks since October. <b>If he can resolve the Bo Nix and Tyler Shough question, which has now gone against him three times, he is a live underdog.</b></p></div>
     </div>
 
     <div class="mu">
-      <div class="muhead"><span class="w">The Fosterbas</span><span class="score hi">97.68</span><span class="vs">vs</span><span class="score lo">61.99</span><span class="l">Antonio Banderas</span></div>
-      <p class="muline">Projected edge 35.69 &middot; biggest on the board</p>
-      <div class="mubody"><p>Kozel projects for <b>61.99, the lowest of the week</b>, a fortnight after starting a quarterback on injured reserve for the fifth consecutive time and a week after starting Mahomes for 36.42. He has won two in a row. Foster is 7&ndash;3 and has now had both experiences available at quarterback, getting it wrong five weeks running and then right once, for a defeat.</p></div>
+      <div class="muhead"><span class="w">The Fosterbas</span><span class="score hi">107.48</span><span class="vs">vs</span><span class="score lo">100.47</span><span class="l">the11s</span></div>
+      <p class="muline">Projected edge 7.01 &middot; closest line on the board</p>
+      <div class="mubody"><p>Brooks has lost five in a row and sits 2&ndash;9 with the worst efficiency, the most benched points and the most roster moves in the league, and is projected within 7.01 of a team that has clinched. Foster has clinched and has a quarterback question that has resolved itself twice in two weeks, once by luck and once by bye. <b>Nothing rides on this except whether Brooks ends the season with a win in him.</b></p></div>
     </div>
   </section>
 
   <footer>
-    Weeks captured after the Monday night game: 15, 22 and 29 September, 6, 13 and 20 October, then weeks 7 and 8 together on 9 November and weeks 9 and 10 together on 17 November. Weeks 1&ndash;9 are final; week 10&rsquo;s correction window closes Thursday 19 November. Every score in weeks 7 to 10 was derived twice, from box-score starter sums and from cumulative points-for differences, and all forty-eight agree; week 10&rsquo;s six pairings were themselves recovered from points-against differences and reconcile in both directions. The twelve season totals match Yahoo&rsquo;s standings exactly, which also confirms no correction has touched weeks 1 to 9. A +0.50 correction landed on St. Dorothy Mantooth&rsquo;s week 4 total after publication and is reflected above; no other week has changed.<br>
+    Weeks captured after the Monday night game: 15, 22 and 29 September, 6, 13 and 20 October, then weeks 7 and 8 together on 9 November, weeks 9 and 10 together on 17 November, and week 11 on 24 November. Weeks 1&ndash;10 are final; week 11&rsquo;s correction window closes Thursday 26 November. Every score from week 7 onward was derived twice, from box-score starter sums and from cumulative points-for differences, and all sixty agree; each pairing also reconciles independently against the points-against differences. The twelve season totals match Yahoo&rsquo;s standings exactly, which also confirms no correction has touched weeks 1 to 10. A +0.50 correction landed on St. Dorothy Mantooth&rsquo;s week 4 total after publication and is reflected above; no other week has changed.<br>
     From week 9, optimal lineups exclude players sitting in the IR roster slot, since activating one requires a roster move rather than a lineup decision. Players carrying an IR designation on the bench or in a starting slot remain eligible, because managers demonstrably start them. No earlier week is affected: every IR-slot player in weeks 1&ndash;8 scored 0.00.<br>
     Lineup efficiency compares points scored against the highest-scoring legal lineup that roster could have started that week, computed slot by slot against real position eligibility with the flex included, from full starter and bench box scores.<br>
     Source: Yahoo Fantasy league 714499. One franchise is listed by its manager&rsquo;s name. &nbsp;&middot;&nbsp; <a href="https://scotterall-cs.github.io/laker-legends/">The Record Book</a>
@@ -1646,7 +1798,8 @@ footer a{color:var(--good)}
     wk8: document.getElementById('wk8'),
     wk9: document.getElementById('wk9'),
     wk10: document.getElementById('wk10'),
-    wk11: document.getElementById('wk11')
+    wk11: document.getElementById('wk11'),
+    wk12: document.getElementById('wk12')
   };
   var labels = {
     wk1: 'Week 1 final',
@@ -1658,11 +1811,12 @@ footer a{color:var(--good)}
     wk7: 'Week 7 final',
     wk8: 'Week 8 final',
     wk9: 'Week 9 final',
-    wk10: 'Week 10 · corrections close Thu 19 Nov',
-    wk11: 'Week 11 · projections as of Tue 17 Nov'
+    wk10: 'Week 10 final',
+    wk11: 'Week 11 · corrections close Thu 26 Nov',
+    wk12: 'Week 12 · projections as of Tue 24 Nov'
   };
   function show(key){
-    if(!panes[key]) key = 'wk10';
+    if(!panes[key]) key = 'wk11';
     for(var k in panes){ panes[k].hidden = (k !== key); }
     status.textContent = labels[key];
     if(sel.value !== key) sel.value = key;
@@ -1671,7 +1825,7 @@ footer a{color:var(--good)}
   sel.addEventListener('change', function(){ show(sel.value); });
   window.addEventListener('hashchange', function(){ show(location.hash.replace('#','')); });
   var start = location.hash.replace('#','');
-  show(panes[start] ? start : 'wk10');
+  show(panes[start] ? start : 'wk11');
 })();
 </script>
 
