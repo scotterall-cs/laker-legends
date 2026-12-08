@@ -134,6 +134,14 @@ td.name{font-family:"Source Serif 4",Georgia,serif; font-size:15px; white-space:
 .notes p{margin:0 0 13px}
 .notes strong{color:var(--ink); font-weight:600}
 
+.playoffbox{display:block; margin:30px 0 44px; padding:24px 22px 26px;
+  border:2px solid var(--bad); border-radius:2px; background:var(--bad-wash)}
+.playoffbox > h2.disp{font-size:clamp(23px,3.4vw,34px)}
+.pb-eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace; font-size:10px; font-weight:700;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--bad); margin:0 0 10px}
+.playoffbox .sub-h2{margin-top:0}
+@media (max-width:660px){ .playoffbox{padding:18px 15px 20px; margin:24px 0 34px} }
+
 footer{margin-top:48px; padding-top:16px; border-top:3px solid var(--ink);
   font-size:10px; letter-spacing:.05em; color:var(--ink-3); line-height:1.9}
 
@@ -155,6 +163,51 @@ footer{margin-top:48px; padding-top:16px; border-top:3px solid var(--ink);
     <h1 class="disp">The Record Book</h1>
     <p class="standfirst">Every champion since 2014, every finish by every manager, and the 2026 season measured down to the bench. Reconstructed season by season from the Yahoo archive, league 714499 and its eleven predecessors.</p>
   </div>
+
+  <section class="playoffbox">
+    <p class="pb-eyebrow">Playoff picture &nbsp;&middot;&nbsp; as of 8 December</p>
+    <h2 class="disp" style="margin-top:0">Six in, six out, and one man who lost on a tiebreak he won</h2>
+    <p class="sub-h" style="margin-top:6px">The regular season finished on 7 December. <b>Nobody is on the bubble any more</b> &mdash; the field is settled. What follows is the format, the six who got in, the two who missed and why, and what each surviving team needs from here.</p>
+
+    <p class="sub-h2">The format</p>
+    <div class="notes" style="margin-top:8px">
+      <p><strong>Six of twelve teams qualify. Three rounds, weeks 14 to 16, ending Monday 28 December.</strong></p>
+      <p><strong>The top two seeds get a bye</strong> through week 14 and enter in the semi-finals.</p>
+      <p><strong>There is no reseeding.</strong> The bracket is fixed when it is drawn: the 4/5 winner goes to the 1 seed, the 3/6 winner goes to the 2 seed, whatever the scores look like.</p>
+      <p><strong>A tied playoff matchup is broken by regular-season record against that opponent.</strong></p>
+      <p><strong>Eliminated teams are not locked</strong>, so the consolation bracket keeps playing and those managers can still set lineups and work the wire.</p>
+    </div>
+
+    <p class="sub-h2" style="margin-top:22px">Who is in</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th scope="col">Seed</th><th scope="col">Team</th><th scope="col">Manager</th><th scope="col">Rec</th><th scope="col">PF</th><th scope="col">Week 14</th></tr></thead>
+      <tbody>
+        <tr><td class="dim">1</td><td class="name">Eastern Hognosers</td><td class="dim">Alex</td><td><b>11&ndash;2</b></td><td class="good">1610.82</td><td class="good">Bye &rarr; semi-final</td></tr>
+        <tr><td class="dim">2</td><td class="name">Mike Honcho</td><td class="dim">Cody</td><td><b>10&ndash;3</b></td><td class="good">1574.86</td><td class="good">Bye &rarr; semi-final</td></tr>
+        <tr><td class="dim">3</td><td class="name">The Fosterbas</td><td class="dim">Foster</td><td><b>10&ndash;3</b></td><td class="num">1564.54</td><td class="num">vs 6 No Suh For You</td></tr>
+        <tr><td class="dim">4</td><td class="name">Least LIKELY to Succeed</td><td class="dim">Austin</td><td><b>8&ndash;5</b></td><td class="num">1499.80</td><td class="num">vs 5 Fortier&rsquo;s Mandingos</td></tr>
+        <tr><td class="dim">5</td><td class="name">Fortier&rsquo;s Mandingos</td><td class="dim">Zac</td><td><b>8&ndash;5</b></td><td class="num">1398.78</td><td class="num">at 4 Least LIKELY</td></tr>
+        <tr><td class="dim">6</td><td class="name">No Suh For You</td><td class="dim">Calvin</td><td><b>6&ndash;7</b></td><td class="num">1491.80</td><td class="num">at 3 The Fosterbas</td></tr>
+      </tbody>
+    </table></div>
+
+    <p class="sub-h2" style="margin-top:22px">Who missed, and how close</p>
+    <div class="notes" style="margin-top:8px">
+      <p><strong>August West, 6&ndash;7, seventh.</strong> Cook finished level with Calvin on record and lost the seed. <b>He also beat Calvin head to head</b>, 129.66 to 122.50 in week 11, which was their only meeting. The seed went to Calvin anyway, on 1491.80 points to 1411.14 &mdash; a gap of 80.66 across thirteen weeks.</p>
+      <p><strong>Two lineups would have made him the sixth seed outright.</strong> In week 13 he benched Caleb Williams for 21.16 and started C.J. Stroud for 12.82; his optimal lineup beats Austin by <b>1.04</b> and he finishes 7&ndash;6. In week 12 he left 63.20 unplayed in a game his optimal lineup wins by eleven. Either one puts him in without a tiebreak at all.</p>
+      <p><strong>Antonio Banderas, 5&ndash;8, eighth</strong>, needed to win out and have both 6&ndash;7 teams lose out, and did not get the chance &mdash; Kozel was mathematically gone before the last week, which is also when he beat the second seed as a 13.71-point underdog.</p>
+    </div>
+
+    <p class="sub-h2" style="margin-top:22px">What each live team needs</p>
+    <div class="notes" style="margin-top:8px">
+      <p><strong>Alex and Cody need nothing this week.</strong> Both are through to the semi-finals. Alex faces the 4/5 winner, Cody the 3/6 winner, and that is fixed &mdash; a big week from a lower seed cannot move either matchup, because there is no reseeding. Two wins each from here is the title.</p>
+      <p><strong>Foster must beat Calvin to reach Cody.</strong> Yahoo projects him to <b>lose by 7.24</b>, the only seed projected behind a lower one. He has got the quarterback call right four playing weeks running, which is the form that got him here.</p>
+      <p><strong>Calvin must win at The Fosterbas, as the lowest seed and the projected favourite.</strong> He is 6&ndash;7 holding the fourth-most points in the league and has made eight roster moves all season. Beat Foster and he gets Cody, who has the best lineup efficiency in the league.</p>
+      <p><strong>Austin must beat Zac to reach Alex.</strong> He is projected to <b>lose by 12.87</b>. He arrives off a 78.3% week, with 516.30 points benched for the season, second-most in the league. The points have never been his problem.</p>
+      <p><strong>Zac must beat Austin, and is the projected favourite to do it.</strong> Three straight wins, a 148.38 at 99.0% to close the regular season, and the fewest points benched in the league by 107 &mdash; on no waiver budget since 28 October.</p>
+      <p><strong>Both quarterfinals are projected for the lower seed.</strong> If that holds, the semi-finals are Alex against Zac and Cody against Calvin.</p>
+    </div>
+  </section>
 
   <h2 class="disp">Champions</h2>
   <p class="sub-h">Twelve seasons. Six different winners, three of whom have three rings each. Team names change constantly, so the manager is the thing to read.</p>
@@ -432,7 +485,7 @@ footer{margin-top:48px; padding-top:16px; border-top:3px solid var(--ink);
       <tr><td class="dim">6</td><td class="name">No Suh For You</td><td class="dim">Calvin</td><td class="num">at 3 The Fosterbas</td></tr>
     </tbody>
   </table></div>
-  <p class="muline" style="margin-top:8px">Semi-finals week 15, final week 16. August West missed the sixth seed on a points tiebreak, 1411.14 to 1491.80.</p>
+  <p class="muline" style="margin-top:8px">Semi-finals week 15, final week 16, ending Monday 28 December. No reseeding. August West missed the sixth seed on a tiebreak with No Suh For You at 6&ndash;7, despite having beaten them head to head in week 11; the seeds follow points for, 1491.80 to 1411.14.</p>
 
   <p class="sub-h2" style="margin-top:26px">Season awards, by the numbers</p>
   <div class="tablewrap"><table>
@@ -466,7 +519,7 @@ footer{margin-top:48px; padding-top:16px; border-top:3px solid var(--ink);
     <p><strong>Connor lost the same quarterback decision four times</strong> &mdash; benched Bo Nix for 26.18 in week 7, then Tyler Shough for 19.70, 15.28 and 14.22 in weeks 9, 11 and 12 &mdash; and released Shough on 2 December. Two of those four games his optimal lineup wins.</p>
     <p><strong>Kozel started Lamar Jackson from the IR slot for 0.00 in five consecutive weeks</strong>, latterly with Patrick Mahomes on his bench for 16.48. He relented in week 10, started Mahomes for 36.42, won, released Jackson on 19 November, and finished the season by beating the second seed 94.70 to 84.90 as a 13.71-point underdog. Cook matched the run with three straight weeks of starting Tyler Loop, a kicker on injured reserve, for 7.00, 2.00 and 0.00.</p>
     <p><strong>Sam finishes 4&ndash;9 with the ninth seed, 535.96 points benched and 86.7% efficiency</strong>, holding the seventh-most points scored. Week 11 cost him 61.76 off the bench in a game his optimal lineup still loses by 0.76; week 12 cost him 53.80 in a game his optimal lineup wins by twenty; week 13 he won by 42.70 and still left 52.90 unplayed.</p>
-    <p><strong>Calvin made the playoffs at 6&ndash;7 on eight roster moves, fewer than anyone bar Cody.</strong> He scored 1491.80, more than both 8&ndash;5 teams, and took the sixth seed from Cook by 80.66 points. He also played three perfect lineups, as many as anyone.</p>
+    <p><strong>Calvin made the playoffs at 6&ndash;7 on eight roster moves, fewer than anyone bar Cody.</strong> He scored 1491.80, more than both 8&ndash;5 teams, and took the sixth seed from Cook by 80.66 points &mdash; <b>despite losing to him head to head in week 11</b>, their only meeting. He also played three perfect lineups, as many as anyone.</p>
     <p><strong>Nobody made a trade.</strong> Thirteen weeks, twelve teams, zero trades in either direction.</p>
   </div>
 
